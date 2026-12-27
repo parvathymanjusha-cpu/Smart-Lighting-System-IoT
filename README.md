@@ -64,8 +64,12 @@ An embedded system is a specialized combination of hardware and firmware enginee
 | Red LED Cathode (short/flat leg) | Resistor (`220 ohm` typical) -> `GND` | Current-limiting path for the LED |
 
 ### Circuit Screenshots
-- Add your Wokwi screenshot for **Dark / LED ON** (`Sensor State: 0`).
-- Add your Wokwi screenshot for **Bright / LED OFF** (`Sensor State: 1`).
+- Wokwi screenshot for **Bright / LED OFF** (`Sensor State: 1`).
+<img width="1920" height="1080" alt="Screenshot 2026-12-27 191250" src="https://github.com/user-attachments/assets/4ae09d77-0292-48de-b76d-198a106337fb" />
+
+- Wokwi screenshot for **Dark / LED ON** (`Sensor State: 0`).
+<img width="1920" height="1080" alt="Screenshot 2026-12-27 191304" src="https://github.com/user-attachments/assets/ade6899f-d9bb-4aae-bbb6-1d91bf53a75d" />
+
 
 ### Source Code
 
